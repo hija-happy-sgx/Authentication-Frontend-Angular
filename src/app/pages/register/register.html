@@ -1,0 +1,17 @@
+<div class="register-container">
+	<h2>Register</h2>
+	<form>
+		<label for="email">Email</label>
+		<input id="email" type="email" name="email" [(ngModel)]="registerObj.Email" required />
+		<label for="phone">Phone Number</label>
+		<input id="phone" type="tel" name="phone" [(ngModel)]="registerObj.Phone"  required />
+		<label for="name">Name</label>
+		<input id="name" type="text" name="name" [(ngModel)]="registerObj.Name"  required />
+		<label for="password">Password</label>
+		<input id="password" type="password" name="password" [(ngModel)]="registerObj.Password"  required />
+		<button type="submit">Register</button>
+		</form>
+		<div class="login-link">
+			Already have an account?
+			<a routerLink="/login">Login</a>
+	</div>

@@ -1,0 +1,16 @@
+<div class="login-container">
+	<h2>Login</h2>
+	<form>
+		<label for="email">Email</label>
+		<input id="email" type="email" name="email" [(ngModel)]="loginObj.Email" required />
+		<label for="password">Password</label>
+		<input id="password" type="password" name="password" [(ngModel)]="loginObj.Password" required />
+		<button type="submit" (click)="onLogin()">Login</button>
+         <div class="register-link">
+        Don't have an account?
+        <a routerLink="/register">Register</a>
+    </div>
+	</form>
+</div>
+
+   
